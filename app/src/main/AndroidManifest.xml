@@ -3,7 +3,8 @@
 
     <application
         android:allowBackup="false"
-        android:label="临时Root探测">
+        android:label="临时Root探测"
+        android:theme="@android:style/Theme.Material.NoActionBar">
 
         <activity
             android:name=".MainActivity"
